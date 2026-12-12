@@ -3,10 +3,13 @@
   "id": "dimensionsrenewable",
   "version": "${version}",
   "name": "Dimensions Renewable",
-  "description": "Adds recipes for renewable dimension resources and changes phantom drops",
+  "description": "Adds recipes for renewable dimension resources and changes phantom drops.",
   "authors": [
     "Rul"
   ],
+  "contact": {
+    "sources": "https://github.com/RulOfficial/dimensions-renewable"
+  },
   "icon": "assets/dimensionsrenewable/icon.png",
   "environment": "*",
   "depends": {
