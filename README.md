@@ -1,6 +1,6 @@
 # Dimensions Renewable
 
-A Fabric mod that adds recipes for renewable dimension resources and changes phantom drops
+A Fabric mod that adds recipes for renewable dimension resources and changes phantom drops.
 
 ## Requirements
 
@@ -23,4 +23,4 @@ On Windows:
 gradlew.bat build
 ```
 
-Build output is written to `build/libs/`
+Build output is written to `build/libs/`.
