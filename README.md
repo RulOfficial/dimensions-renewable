@@ -4,7 +4,7 @@ A Fabric mod that adds recipes for renewable dimension resources and changes pha
 
 ## Requirements
 
-- Minecraft 1.21.4
+- Minecraft 1.21.1
 - Fabric Loader
 - Fabric API
 - Java 21 or later
